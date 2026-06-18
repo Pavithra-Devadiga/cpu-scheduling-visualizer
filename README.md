@@ -2,6 +2,7 @@
 
 A complete suite for simulating and visualizing various **CPU Scheduling Algorithms**, consisting of a performance-oriented **C++ CLI Engine** and a premium **React + TypeScript Interactive Web Visualizer**.
 
+DEMO : https://pavithra-devadiga.github.io/cpu-scheduling-visualizer/
 ---
 
 ## 📖 Table of Contents
